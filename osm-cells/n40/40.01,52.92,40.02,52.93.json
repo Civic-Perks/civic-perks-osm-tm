@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.01,"west":52.92,"north":40.02,"east":52.93},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/382276491",40.01032,52.92812,"Теплоэлектростанция","landuse/industrial"],["node/3854704010",40.01069,52.92535,"","man_made/chimney"]]}

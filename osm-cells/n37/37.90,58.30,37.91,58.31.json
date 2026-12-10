@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":37.9,"west":58.3,"north":37.91,"east":58.31},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/477122973",37.9004,58.30346,"","amenity/parking"],["node/3487354357",37.90747,58.30022,"Bus Stop","highway/bus_stop"]]}

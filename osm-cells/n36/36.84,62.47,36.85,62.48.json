@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.84,"west":62.47,"north":36.85,"east":62.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/601280461",36.84325,62.47286,"Gas Station 185 Garaköl","amenity/fuel"],["node/2424012078",36.84736,62.47502,"Km 116","railway/halt"]]}

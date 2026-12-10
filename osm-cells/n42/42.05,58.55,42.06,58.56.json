@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.05,"west":58.55,"north":42.06,"east":58.56},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6431135486",42.05559,58.55409,"","amenity/bus_station"],["node/6431134688",42.05578,58.55387,"","amenity/car_wash"]]}
